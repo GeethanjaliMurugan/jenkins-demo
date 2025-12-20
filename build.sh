@@ -1,1 +1,0 @@
-echo "echo Hello from Jenkins Webhook Build!"
